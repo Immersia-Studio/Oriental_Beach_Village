@@ -1,0 +1,221 @@
+#: locale=fr
+
+## Action
+
+### URL
+LinkBehaviour_537A593F_73D9_8881_4198_D55E5BE6BA8C.source = https://orientalbeachvillage-phuket.com/
+LinkBehaviour_7459D33E_6E98_3D36_41D1_77E237918526.source = https://www.facebook.com/OrientalBeachVillagePhuket/
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11148.239343246574!2d98.25529320626323!3d8.92618888556457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3050cf6e4fc2d44f%3A0xd35374b790a098f!2sOriental%20Beach%20Village!5e0!3m2!1sfr!2sfr!4v1780171400291!5m2!1sfr!2sfr
+
+## Hotspot
+
+### Text
+HotspotPanoramaOverlayTextImage_68D43452_70A8_9CBB_4187_CBAFD6AE006B.text = Another view of the beach at sunset
+HotspotPanoramaOverlayTextImage_54383F1F_73F9_8CA9_41D8_819DD38A7BB6.text = Click here to visit the Villa
+HotspotPanoramaOverlayTextImage_7BE73963_69A2_102A_41BB_ADD97ACA1E99.text = Go to fitness room
+HotspotPanoramaOverlayTextImage_7AE2220E_69A2_13FA_41C1_2DC1F36E4276.text = Go to the Swimming pool
+HotspotPanoramaOverlayTextImage_7F272C7F_6AA7_F01B_41D1_B1E4E5C4EF08.text = Go to the restaurant
+HotspotPanoramaOverlayTextImage_7C54AF41_6E79_C54B_41D3_D7B1D6C299EA.text = Movie presentation resort
+HotspotPanoramaOverlayTextImage_6498180C_70B7_B4AF_41DB_8EEB3DC32657.text = Return
+HotspotPanoramaOverlayTextImage_7A818667_69A6_102A_41D0_C22D71B7CAB5.text = Swimming pool by day
+HotspotPanoramaOverlayTextImage_7A11C834_69A2_102E_41C6_E39C1756E411.text = The pool by night
+HotspotPanoramaOverlayTextImage_66E5BAAA_6962_7025_41D0_052F70ECA991.text = The resort entrance
+
+### Tooltip
+HotspotPanoramaOverlayArea_572AD5B0_7379_BB9F_41CC_36635907ECAC.toolTip = You have an outdor shower
+HotspotPanoramaOverlayArea_79E18EB7_6966_102A_41CF_E1EC6FB38C13.toolTip = You’ll have a keypad code, giving you the freedom to come and go securely
+
+### URL
+FramePanoramaOverlay_545363D6_73FB_7BB8_41DB_189410693712.url = https://immersia-studio.github.io/oriental-village_villa/
+overlay_7C3A05E8_69E6_1026_41D8_C4328B1CE404.url = //www.youtube.com/embed/Qa-vC8gE5_U
+
+## Media
+
+### Audio
+audiores_5008CD87_717B_8B81_41C2_0494F3ED93BA.mp3Url = media/audio_5066DB74_7177_8887_41DA_2DE4F5EE463D_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5C4139EB_7368_8B81_4172_5CB10C46691C.mp3Url = media/audio_5C330512_7368_9883_41C0_92E051D2EFA2_fr.mp3
+audiores_5ADF3DF9_7168_8B81_41DB_A14DD995C5F1.mp3Url = media/audio_5D372039_7157_B881_41CA_D3B37B534D50_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_6578453E_70B8_BCEB_41A1_34CB66011D2E.mp3Url = media/audio_6513BF0B_70BB_8CA9_41D6_10D9831BA9D7_fr.mp3
+audiores_673CD751_7158_FCB6_41BF_9EBFBF381E99.mp3Url = media/audio_661D330E_7158_B4AA_41B1_2C66958F66C9_fr.mp3
+audiores_673CD751_7158_FCB6_41BF_9EBFBF381E99.mp3Url = media/audio_661D330E_7158_B4AA_41B1_2C66958F66C9_fr.mp3
+audiores_673CD751_7158_FCB6_41BF_9EBFBF381E99.mp3Url = media/audio_661D330E_7158_B4AA_41B1_2C66958F66C9_fr.mp3
+audiores_673CD751_7158_FCB6_41BF_9EBFBF381E99.mp3Url = media/audio_661D330E_7158_B4AA_41B1_2C66958F66C9_fr.mp3
+audiores_673CD751_7158_FCB6_41BF_9EBFBF381E99.mp3Url = media/audio_661D330E_7158_B4AA_41B1_2C66958F66C9_fr.mp3
+audiores_57083498_73AB_7DB7_41D0_FB2407D2D147.mp3Url = media/audio_6950A48B_73AB_BDAA_41C2_E1F143E83262_fr.mp3
+audiores_57083498_73AB_7DB7_41D0_FB2407D2D147.mp3Url = media/audio_6950A48B_73AB_BDAA_41C2_E1F143E83262_fr.mp3
+audiores_57083498_73AB_7DB7_41D0_FB2407D2D147.mp3Url = media/audio_6950A48B_73AB_BDAA_41C2_E1F143E83262_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+audiores_6BB5065F_70A9_9CA9_41AE_58934A4178F0.mp3Url = media/audio_6B4220B9_70A9_75E9_41D2_F0CFE92B2C21_fr.mp3
+
+### Audio Subtitles
+
+### Image
+imlevel_5760805E_73E8_94AB_41D7_CE591425FAE1.url = media/panorama_68EF2F4E_6406_6BD7_41A5_6CCE2CEE53A1_HS_nke3zvtt_fr.webp
+imlevel_6501CEB0_70A8_8DF7_41CC_EFCB7D096D11.url = media/panorama_6FC389C8_6409_96DB_41CB_0C6845FD88FB_HS_nr9uw10a_fr.webp
+imlevel_7F2DBF21_69A2_3026_41C2_37AFA5123764.url = media/panorama_6FC3C4DE_6409_9EF7_41CA_4230FA5CBE3A_HS_0ckris0n_fr.webp
+imlevel_7F2F0EB9_69A2_3026_41D1_4B51370B4104.url = media/panorama_6FC44312_640A_9B4F_41C1_9E7E13C6D149_HS_keok2cgb_fr.webp
+imlevel_7F2FEE70_69A2_3026_41CA_80E40B510344.url = media/panorama_6FC476B3_640A_FD4C_41BE_D9A321364BCF_HS_hte44gg4_fr.webp
+imlevel_7F363DD7_69A2_306A_41D1_10EF44456E47.url = media/panorama_6FC4E643_640A_9DCD_41D7_06527DC24FC4_HS_hk1sumsd_fr.webp
+imlevel_77C7749A_6EE8_3BF9_41AF_4CE873979F06.url = media/panorama_6FC4E643_640A_9DCD_41D7_06527DC24FC4_HS_zlmmshp8_fr.webp
+imlevel_68C37C00_7368_8C97_419E_A1734A7A14E0.url = media/panorama_6FCC44E9_6406_7EDD_41D6_16A9EEFA2996_HS_7zifb425_fr.webp
+imlevel_7F2C4F56_69A2_306A_41B2_FAC13FF663A1.url = media/panorama_6FCD5866_6406_F5D7_41B6_5E9CACFC5B3C_HS_ym2shtjk_fr.webp
+imlevel_7F2B2FAA_69A2_3025_41A0_32F8F0BDD31B.url = media/panorama_7A387ED8_69A6_1066_41AC_B8F4BD91C168_HS_8ajsd3yh_fr.webp
+imlevel_6E5272CE_70A8_95AA_41C6_B8393685881C.url = media/popup_69D15980_70AB_7797_41A5_CDC247AC68D2_fr_0_0.webp
+imlevel_6E5D42CE_70A8_95AA_41CC_A1696C33CA15.url = media/popup_69D15980_70AB_7797_41A5_CDC247AC68D2_fr_0_1.webp
+imlevel_6E5D72CF_70A8_95A9_41D5_E1E168545147.url = media/popup_69D15980_70AB_7797_41A5_CDC247AC68D2_fr_0_2.webp
+imlevel_4C32BE2A_70D9_8883_41DC_4A2AC56D6E02.url = media/zoomImage_66854FD7_70A9_8BBA_41C2_4D96A5B86606_fr_0_0.png
+imlevel_4C32AE2A_70D9_8883_41DA_6D225B4F7454.url = media/zoomImage_66854FD7_70A9_8BBA_41C2_4D96A5B86606_fr_0_1.png
+imlevel_4C310E2C_70D9_8887_4177_B247E2E44EC2.url = media/zoomImage_66854FD7_70A9_8BBA_41C2_4D96A5B86606_fr_0_2.png
+imlevel_4C2C7E1A_70D9_8883_41D8_2B15330BC675.url = media/zoomImage_66A18D4D_70A9_8CAE_4190_152CB19A08A5_fr_0_0.png
+imlevel_4C2C1E1A_70D9_8883_41C5_4866BA120E80.url = media/zoomImage_66A18D4D_70A9_8CAE_4190_152CB19A08A5_fr_0_1.png
+imlevel_4C2C0E1A_70D9_8883_41C9_DFA123AEEA0A.url = media/zoomImage_66A18D4D_70A9_8CAE_4190_152CB19A08A5_fr_0_2.png
+imlevel_4C318E4E_70D9_8883_4198_9860AD9B48CF.url = media/zoomImage_773C82FB_6EF8_3F3E_41A7_7020AD8E9D2D_fr_0_0.png
+imlevel_4C31BE4E_70D9_8883_41CC_064D4AAC53F1.url = media/zoomImage_773C82FB_6EF8_3F3E_41A7_7020AD8E9D2D_fr_0_1.png
+imlevel_4C305E4E_70D9_8883_41D3_1D3D43E829D3.url = media/zoomImage_773C82FB_6EF8_3F3E_41A7_7020AD8E9D2D_fr_0_2.png
+imlevel_4C30FE5E_70D9_8883_4192_4D1A9AB2FF32.url = media/zoomImage_77B365A0_6EF8_45CA_41B8_8D7C2B45F16A_fr_0_0.png
+imlevel_4C31EE5F_70D9_8881_4195_E381FFF7EB5E.url = media/zoomImage_77B365A0_6EF8_45CA_41B8_8D7C2B45F16A_fr_0_1.png
+imlevel_4C31BE5F_70D9_8881_41C1_2B2E4C754042.url = media/zoomImage_77B365A0_6EF8_45CA_41B8_8D7C2B45F16A_fr_0_2.png
+imlevel_4C304E3D_70D9_8881_41A6_C193991485B2.url = media/zoomImage_7BC99DF7_6EA7_C536_4190_CE7C15CD4F56_fr_0_0.png
+imlevel_4C324E3D_70D9_8881_41D6_729A976105FC.url = media/zoomImage_7BC99DF7_6EA7_C536_4190_CE7C15CD4F56_fr_0_1.png
+imlevel_4C327E3E_70D9_8883_41D0_8A284BF2D674.url = media/zoomImage_7BC99DF7_6EA7_C536_4190_CE7C15CD4F56_fr_0_2.png
+imlevel_4C334E09_70D9_8881_41D4_B2089E2DF008.url = media/zoomImage_7D336DC9_6EA9_C55A_41D3_99FDA73745B2_fr_0_0.png
+imlevel_4C330E09_70D9_8881_41C0_1DFFEAEAFAFB.url = media/zoomImage_7D336DC9_6EA9_C55A_41D3_99FDA73745B2_fr_0_1.png
+imlevel_4C33DE09_70D9_8881_41CF_68EBB4D9682E.url = media/zoomImage_7D336DC9_6EA9_C55A_41D3_99FDA73745B2_fr_0_2.png
+
+### Popup Image
+
+### Title
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_0.label = 1709784504112
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_1.label = 1709784865347
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_2.label = 1709896949406
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_3.label = 1727355846259
+album_6934D946_70D9_B49B_4190_3AE955A80660.label = Bar restaurent
+panorama_6FCC44E9_6406_7EDD_41D6_16A9EEFA2996.label = Beach
+panorama_6FC3ED79_6409_EFBD_41A2_8DF845C29890.label = Beach Access
+panorama_6FC389C8_6409_96DB_41CB_0C6845FD88FB.label = Beach Cabana
+panorama_6FC9CB7C_6406_ABBB_41D2_71B5A27006A5.label = Beach Daybed Cabana
+panorama_6FC455C3_6409_BECD_41D0_5829B88643CD.label = Beach at sunset
+panorama_6FC47E1B_640A_6D7C_41A4_60E3F3BF75DB.label = Beach at sunset 2
+panorama_6FC38295_6409_9575_41B1_BFFA1789070B.label = Beach end
+panorama_6FCC8C36_6406_ADB7_41B2_A7B7158767A9.label = Entry beach
+panorama_6FCC8863_6406_95CD_41D7_A2FD6B62090E.label = Entry beach next
+panorama_6FC4E643_640A_9DCD_41D7_06527DC24FC4.label = Entry resort
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_4.label = FB_IMG_1756386394042
+panorama_6FC4FAEA_640A_EADC_41CB_449D26ED95CB.label = Fitness Center
+panorama_6FCCC05C_6406_B5FB_41CF_DEA1F3186143.label = Font of tower
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35.label = Food
+panorama_6FCCE498_6406_9D7B_41D8_F41217E75CA3.label = Front of game area
+panorama_6FCD5866_6406_F5D7_41B6_5E9CACFC5B3C.label = Front of restaurent
+panorama_6FC4FF64_640A_ABCB_41BC_3324ADB131EF.label = Game area
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_7.label = IMG-20240520-WA0050
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_8.label = IMG-20240520-WA0187
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_9.label = IMG-20240520-WA0210
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_6.label = IMG_20231114_181507-scaled
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_5.label = IMG_3565-scaled
+panorama_6FCC865C_6406_BDFB_41BF_28A33AA7F973.label = In swimming pool
+panorama_6FC476B3_640A_FD4C_41BE_D9A321364BCF.label = Left tower
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_10.label = Messenger_creation_0f3a7e01-8875-4e36-8f18-51fdd87582b2
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_12.label = Messenger_creation_49392cbe-a76e-4339-802d-f06e6ff1e5e3
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_11.label = Messenger_creation_788d8296-0473-4a7f-8828-da1adb8291de
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37.label = Photo Album Resort
+album_6F9E1D96_70F9_8FBB_41D5_9BC25E6207F2.label = Photo Album restau
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_13.label = Piscine_haut
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_14.label = Plage
+album_76B35DFA_6EE8_C53E_41C0_AF12E1226E37_15.label = Plage_haut
+album_6F9E1D96_70F9_8FBB_41D5_9BC25E6207F2_0.label = RESTO2
+album_6F9E1D96_70F9_8FBB_41D5_9BC25E6207F2_1.label = RESTO2-2
+album_6F9E1D96_70F9_8FBB_41D5_9BC25E6207F2_2.label = RESTO2-4
+album_6F9E1D96_70F9_8FBB_41D5_9BC25E6207F2_3.label = RET2-3
+panorama_6FC4D326_640A_BB57_41D6_8B35659ED6E8.label = Restaurent
+panorama_6FC44312_640A_9B4F_41C1_9E7E13C6D149.label = Right tower
+panorama_6FC3C4DE_6409_9EF7_41CA_4230FA5CBE3A.label = Swimming pool
+panorama_6FC3985D_6409_B5F4_41D4_C0A953A34AA1.label = Swimming pool 2
+panorama_6FC3814C_6409_F7D4_41D8_D0454CA670C1.label = Swimming pool 3
+panorama_7A387ED8_69A6_1066_41AC_B8F4BD91C168.label = Swimming pool at night
+panorama_6FCD416B_6406_97DD_41D2_9CD1B1090131.label = The Promenade
+panorama_6FC3609B_6409_957D_419B_E5921DE3F9BE.label = The Promenade end
+panorama_68EF2F4E_6406_6BD7_41A5_6CCE2CEE53A1.label = The Promenade2
+photo_66210319_70EF_94A9_41CF_C1BDB640A661.label = img_lecture_plage
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_0.label = plat1
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_1.label = plat2
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_2.label = plat3
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_3.label = plat4
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_4.label = plat5
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_5.label = plat6
+album_6EE08E2B_70E8_8CE9_41DC_C71FB3222A35_6.label = plat7
+album_6934D946_70D9_B49B_4190_3AE955A80660_0.label = restau-1
+album_6934D946_70D9_B49B_4190_3AE955A80660_1.label = resto1_2
+photo_6F98E0B2_70D9_F5FB_41D2_F6990649165A.label = shower_sable
+
+## Popup
+
+### Body
+htmlText_6EA70D35_70EF_8CF9_419D_D0715FF377ED.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:justify;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:16px;">Another perfect spot to enjoy a drink or a delicious meal. Explore a different taste of our resort right here, alongside our beach and poolside dining options.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_6F9A025A_70A8_94AB_41A2_1315DE74A841.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:justify;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:16px;">Use our convenient outdoor shower to wash away the sand before heading to the pool or your room.</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_66E2E2AE_70E8_B5EB_416D_C0FE8A6E65E6.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:left;font-size:16px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:16px;">Borrow a book and let the relaxation begin. Enjoy our complementary library, then lose yourself in a story by the pool or face the sea.</SPAN></SPAN></DIV></BODY></HTML></div>
+
+### Title
+window_6EA50D35_70EF_8CF9_41CF_C4734A445C4D.title = BAR & RESTAURENT
+window_6FA46259_70A8_94A9_41C9_5B6A8DCEBF8A.title = Beach Shower
+window_66ECC2AD_70E8_B5E9_41D1_8368324CC250.title = Our Self-Service Literary Corner
+
+## Skin
+
+### Button
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0.label = GO WEBSITE
+Button_7D5C8280_6EA8_7FCA_41D8_2875A7993713.label = IMMERSIA STUDIO
+Button_78387F80_6EE8_C5CA_41D8_8833BB319F2B.label = IMMERSIA STUDIO
+Button_1B998D00_16C4_0505_41AD_67CAA4AAEFE0_mobile.label = INFO
+Button_1B9A6D00_16C4_0505_4197_F2108627CC98.label = LOCATION
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448.label = PANORAMA LIST
+Button_1B999D00_16C4_0505_41AB_D0C2E7857448_mobile.label = PANORAMAS
+Button_1B9A5D00_16C4_0505_41B0_D18F25F377C4.label = PHOTOALBUM
+Button_1B9A5D00_16C4_0505_41B0_D18F25F377C4_mobile.label = PHOTOS
+Button_1B9A3D00_16C4_0505_41B2_6830155B7D52_mobile.label = TOUR CREATOR
+Button_1B9A3D00_16C4_0505_41B2_6830155B7D52.label = TOUR CREATOR
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145_mobile.label = lorem ipsum
+Button_221B5648_0C06_E5FD_4198_40C786948FF0.label = lorem ipsum
+Button_23F057B8_0C0A_629D_41A2_CD6BDCDB0145.label = lorem ipsum
+
+### Image
+Image_1B99DD00_16C4_0505_41B3_51F09727447A.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_fr.png
+Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile.url = skin/Image_1B99DD00_16C4_0505_41B3_51F09727447A_mobile_fr.png
+Image_76A7F543_6EE8_454E_41DB_4BDF7661676B.url = skin/Image_76A7F543_6EE8_454E_41DB_4BDF7661676B_fr.png
+Image_7A3D08C7_6EA9_CB56_41C0_B2E631403165.url = skin/Image_7A3D08C7_6EA9_CB56_41C0_B2E631403165_fr.png
+
+### Multiline Text
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.759999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.669999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">Lorem ipsum</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.669999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">dolor sit amet</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.39vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.3899999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:'Bebas Neue Bold';">consectetur adipiscing elit. Morbi bibendum pharetra lorem, accumsan san nulla.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.53vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:2.3vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:2.3vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.3vmin;font-family:'Bebas Neue Bold';"><B>Donec feugiat:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.42vmin;"> </SPAN><SPAN STYLE="font-size:1.53vmin;">• Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:1.5299999999999996vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:1.53vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV></div>
+HTMLText_221B6648_0C06_E5FD_41A0_77851DC2C548.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.759999999999998vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:7.76vmin;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.669999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.67vmin;font-family:'Bebas Neue Bold';">koh koh khao</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.86vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.3899999999999997vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:3.39vmin;font-family:'Bebas Neue Bold';">oriental beach village</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.42vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.77vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.8743109151047408vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.87vmin;">Looking for an authentic paradise far from the crowds? Welcome to Koh Kho Khao, a pristine island offering the perfect blend of untouched nature, endless sandy beaches, and absolute serenity. Here, time slows down. You can spend your days exploring wild landscapes, relaxing under coconut trees, and experiencing Thailand’s most breathtaking sunsets dipping straight into the Andaman Sea.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.87vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.32vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:1.8743109151047408vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#333333;font-size:1.87vmin;">Ideally located just north of Phuket, this tropical sanctuary is accessible in less than two hours from the international airport. It sits right next to Khao Lak, allowing you to enjoy ultimate peace while staying minutes away from vibrant local markets. It is also the perfect base camp for adventure, being just a short trip from the world-famous Similan Islands and the majestic rainforests of Khao Sok National Park. Koh Kho Khao is the island you’ve been dreaming of—wild, peaceful, yet close to everything.</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:5.139999999999996vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:5.14vh;font-family:'Bebas Neue Bold';">___</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.139999999999996vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:5.14vh;font-family:'Bebas Neue Bold';">Panorama list:</SPAN></SPAN></DIV></div>
+HTMLText_3918BF37_0C06_E393_41A1_17CF0ADBAB12_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:7.98vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:7.98vmin;font-family:'Bebas Neue Bold';">Panorama list:</SPAN></SPAN></DIV></div>
+HTMLText_23F067B8_0C0A_629D_41A9_1A1C797BB055_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:9.73vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:9.73vmin;font-family:'Bebas Neue Bold';">Lorem ipsum</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:9.73vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:9.73vmin;font-family:'Bebas Neue Bold';">dolor sit amet</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:6.23vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#04a3e1;font-size:6.23vmin;font-family:'Bebas Neue Bold';">consectetur adipiscing elit. Morbi bibendum pharetra lorem, accumsan san nulla.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.09vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.04vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:6.23vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:6.23vmin;font-family:'Bebas Neue Bold';"><B>Donec feugiat:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.61vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV></div>
+HTMLText_555F7964_73D9_749F_41A9_9FDA153FA1AE.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:27px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:27px;"><B>The beach haven</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:27px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:20px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffff00;font-size:20px;"><B><I>Where Nature Meets Tranquility</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:17px;"><B>Tucked between lush tropical forests and a pristine 50-meter stretch of beach, Oriental Beach Resort offers an extraordinary blend of natural beauty and leisure. Step into an awe-inspiring world of tranquility and beachfront pleasure.</B></SPAN></SPAN></DIV></div>
+HTMLText_56250D0B_73A8_8CA9_41D0_87E153F88D04.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:37px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:37px;"><B>Game Area</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;">Step into the heart of Oriental Beach Resort's game area. A vibrant hub of camaraderie and friendly competition, it’s the perfect inviting haven for an engaging diversion from the sun and sand.</SPAN></SPAN></DIV></div>
+HTMLText_742C8299_6FA8_DFFA_41B8_95273AAF9A94.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:37px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:37px;"><B>KOH KOH KHAO</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:22px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:22px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ccff;font-size:22px;"><B><I>Welcome to Oriental Beach Village Phuket</I></B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:12px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:17px;">Discover Thailand’s only beachfront naturist resort. An intimate sanctuary combining total freedom, sun-drenched serenity, and luxury suites.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#cccccc;font-size:17px;">Unplug, reconnect, and embrace the ultimate natural escape.</SPAN></SPAN></DIV></div>
+HTMLText_54B2397F_73D9_B769_41DD_1A4F420ECE71.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:37px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:37px;"><B>Swimming Pool</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:16px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:18px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:18px;">A paradise by the sea, our swimming pool is an idyllic sanctuary for both mind and body. Surrounded by lush tropical greenery, the pristine blue water mirrors the skies above, inviting you to immerse in its depths for a truly sensory experience.</SPAN></SPAN></DIV></div>
+HTMLText_577F7F62_73D7_8C9B_41B9_C834E035D21E.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:37px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffff00;font-size:37px;"><B>Fitness</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:22px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:left;font-size:19px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#00ffff;font-size:19px;"><B>Your Wellness Journey</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:15px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="text-align:justify;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-line;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;">Welcome to a place where fitness and relaxation blend seamlessly. Nestled amidst soothing beach vistas, our gym offers a premium array of equipment designed to keep you fit, motivated, and excited—even on vacation.</SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Oriental Beach Village Ressort
